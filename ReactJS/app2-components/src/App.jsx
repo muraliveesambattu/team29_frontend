@@ -1,7 +1,11 @@
 
 import './App.css'
+import { CondtionalRendering } from './CondtionalRendering'
+import UserForm from './UserForm'
+import UserManagement from './UserManagement'
 // import UserComp from './Student'
-import StudentDetails from './StudentDetails'
+// import StudentDetails from './StudentDetails'
+// import UserManagement from './UserManagement'
 // import UserClassComp from './UserClass'
 // import User from './User'
 // import Xyz, { Student, Student1, Student2 } from './Student';
@@ -18,7 +22,10 @@ function App() {
       {/* <UserComp/> */}
       {/* <UserComp/> */}
       {/* <UserClassComp/> */}
-      <StudentDetails/>
+      {/* <StudentDetails/> */}
+      <UserManagement/>
+      {/* <UserForm/> */}
+      {/* <CondtionalRendering/> */}
     </div>
   )
 }
